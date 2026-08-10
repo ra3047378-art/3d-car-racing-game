@@ -19,6 +19,12 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    
+    # यहाँ हमने GitHub Actions को बता दिया कि कोड अंदर वाले फ़ोल्डर में है!
+    defaults:
+      run:
+        working-directory: ./3d-car-racing-game
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -40,7 +46,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './dist'
+          path: './3d-car-racing-game/dist'
 
       - name: Deploy to GitHub Pages
         id: deployment
