@@ -23,7 +23,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: ./3d-car-racing-game
+        working-directory: "./3d-car-racing-game (3)"
 
     steps:
       - name: Checkout
@@ -46,7 +46,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "./3d-car-racing-game/dist"
+          path: "./3d-car-racing-game (3)/dist"
 
       - name: Deploy to GitHub Pages
         id: deployment
